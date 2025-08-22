@@ -1,0 +1,8 @@
+{"bucket":"chat","prompt":"Say hello and ask my name politely."}
+{"bucket":"rewrite","prompt":"Rewrite this more formally: i wanna cancel my order asap"}
+{"bucket":"translate","prompt":"Translate to zh-Hant: Good morning, class."}
+{"bucket":"summarize","prompt":"Summarize this CSV into a markdown table: ..."}
+{"bucket":"code-snippet","prompt":"Write a Python function to dedupe a list, tiny & readable."}
+{"bucket":"code-endpoint","prompt":"Express route POST /todo that validates JSON body."}
+{"bucket":"reasoning","prompt":"Two trains leave A and B... compute meet time; show steps."}
+{"bucket":"research","prompt":"Find 3 recent sources on 'self-supervised radiology' with links."}
